@@ -1,0 +1,41 @@
+[
+  {
+    "model": "climates.cityclimate",
+    "pk": 1,
+    "fields": {
+      "city": "Caracas",
+      "country": "Venezuela",
+      "temperature": 26.5,
+      "humidity": 75,
+      "climate_type": "tropical",
+      "description": "Clima cálido con lluvias ocasionales, típico de ciudad tropical",
+      "last_updated": "2024-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "climates.cityclimate",
+    "pk": 2,
+    "fields": {
+      "city": "Buenos Aires",
+      "country": "Argentina",
+      "temperature": 22.0,
+      "humidity": 65,
+      "climate_type": "temperate",
+      "description": "Clima templado, cuatro estaciones bien marcadas",
+      "last_updated": "2024-01-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "climates.cityclimate",
+    "pk": 3,
+    "fields": {
+      "city": "Bogotá",
+      "country": "Colombia",
+      "temperature": 14.5,
+      "humidity": 80,
+      "climate_type": "temperate",
+      "description": "Clima de montaña, fresco durante todo el año",
+      "last_updated": "2024-01-01T12:00:00Z"
+    }
+  }
+]
